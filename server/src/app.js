@@ -28,6 +28,7 @@ app.use(cookieParser());
 import userRouter from "./routes/user.route.js";
 import messageRouter from "./routes/message.route.js";
 
+app.use("/", (req, res) => res.send("Hello to vercel"));
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/message", messageRouter);
 
